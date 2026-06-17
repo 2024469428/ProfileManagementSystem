@@ -1,0 +1,12 @@
+CREATE TABLE profiles(
+    id INT NOT NULL GENERATED ALWAYS AS IDENTITY (START WITH 1, INCREMENT BY 1),
+    name VARCHAR(100),
+
+    studentId VARCHAR(50),
+
+    program VARCHAR(100),
+
+    email VARCHAR(100),
+
+    hobbies VARCHAR(200)
+);
